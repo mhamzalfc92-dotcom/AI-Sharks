@@ -1,0 +1,52 @@
+:root {
+  --bg: #0f0f12;
+  --bg-card: #1a1a1f;
+  --bg-hover: #25252d;
+  --accent: #00d26a;
+  --accent-dim: #00a854;
+  --text: #f0f0f5;
+  --text-muted: #8a8a9a;
+  --border: #2a2a32;
+  --error: #ff4757;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
